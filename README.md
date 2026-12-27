@@ -14,6 +14,13 @@ Ce dépôt ne contient que la version compilée du jeu, publiée avec GitHub Pag
 
 ## Notes de mise à jour
 
+### 5.3 « Les cartons » (27/12/2026)
+- On peut enfin perdre. Une journée ratée pose un carton près de la chaise d'Ando, une belle journée en retire un. À trois dans la même semaine, il est remercié à 17 h 31, repris à 17 h 36 (seul candidat), et la partie revient au lundi matin. On perd la semaine, jamais la partie, et le carnet d'Ando reste. De petits cartons à côté du jour rappellent où l'on en est.
+- La faillite du service n'est plus un cul-de-sac : la direction étudie le dossier « cinq minutes », puis accorde un nouveau budget. La deuxième fois, elle ajoute une promotion.
+- Les ingénieurs partis peuvent revenir en consultants quand il n'y a plus personne à embaucher.
+- La direction compte aussi les livraisons, même en retard : dix pour devenir chef de département, vingt-cinq pour devenir directeur technique.
+- Au téléphone, l'astuce des premiers appels s'adapte à qui a déjà trop attendu ou reste vexé.
+
 ### 5.2.2 (28/10/2026)
 - Jeu complet contrôlé de bout en bout, version par version : plus aucun défaut connu ouvert.
 - Corrigé : en rechargeant la page en plein appel, le téléphone restait caché derrière le résultat de l'atelier.

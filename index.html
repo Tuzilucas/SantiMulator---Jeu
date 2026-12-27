@@ -13,25 +13,25 @@
     <meta name="description" content="An’doSim — une journée dans la peau d’Ando, informaticien. « Ah, juste faïve minoutes, ai arrrive. »" />
     <meta property="og:title" content="An’doSim" />
     <meta property="og:description" content="Une journée dans la peau d’Ando, informaticien. « Faïve minoutes, ai arrrive. »" />
-    <meta property="og:image" content="https://tuzilucas.github.io/AndoSim/jaquette.png" />
-    <meta property="og:url" content="https://tuzilucas.github.io/AndoSim/" />
+    <meta property="og:image" content="https://tuzilucas.github.io/SantiMulator---Jeu/jaquette.png" />
+    <meta property="og:url" content="https://tuzilucas.github.io/SantiMulator---Jeu/" />
     <meta name="twitter:card" content="summary_large_image" />
     <title>An’doSim</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='4' y='1' width='8' height='1' fill='%232a2231'/%3E%3Crect x='3' y='2' width='10' height='7' fill='%23e6ad85'/%3E%3Crect x='3' y='8' width='10' height='3' fill='%23a59d93'/%3E%3Crect x='5' y='5' width='1' height='2' fill='%232a2231'/%3E%3Crect x='10' y='5' width='1' height='2' fill='%232a2231'/%3E%3Crect x='2' y='11' width='12' height='5' fill='%234f87c9'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-zKkAEt0Y.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/textes-B8OAvYG2.js">
-    <link rel="modulepreload" crossorigin href="./assets/monde-FA5AvO1j.js">
-    <link rel="modulepreload" crossorigin href="./assets/automation-BViVDh8B.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendredi-BJvfQh7O.js">
-    <link rel="modulepreload" crossorigin href="./assets/portrait-ClDzTNM1.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DyFs64Cp.css">
+    <script type="module" crossorigin src="./assets/index-Bu2G9pal.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/textes-Cf0Sxzbq.js">
+    <link rel="modulepreload" crossorigin href="./assets/monde-BS6gMy7T.js">
+    <link rel="modulepreload" crossorigin href="./assets/automation-Cx52g9d1.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendredi-CGUs71BW.js">
+    <link rel="modulepreload" crossorigin href="./assets/portrait-sxQZbPed.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-6eOufecq.css">
   </head>
   <body>
     <div id="app">
       <header id="hud" class="hud" data-t-label="hud.label">
         <div class="hud-block hud-clock">
           <span id="hud-god" class="hud-god hidden" data-t="hud.god" data-t-title="hud.god.title"></span>
-          <span id="hud-day" class="hud-day" data-t="hud.day"></span><span id="hud-day-short" class="hud-day hud-day-short" aria-hidden="true" data-t="hud.dayShort"></span>
+          <span id="hud-day" class="hud-day" data-t="hud.day"></span><span id="hud-day-short" class="hud-day hud-day-short" aria-hidden="true" data-t="hud.dayShort"></span><span id="hud-cartons" class="hud-cartons hidden" role="img"></span>
           <span id="hud-time" class="lcd">08:30</span>
           <span class="hud-progress" aria-hidden="true"><span id="hud-progress-bar"></span></span>
         </div>
@@ -173,6 +173,7 @@
             <h2 id="end-title" class="end-rank"></h2>
             <p id="end-comment" class="muted"></p>
             <p id="end-galon" class="end-hint end-galon hidden"></p>
+            <div id="end-cartons" class="end-week end-cartons hidden"></div>
             <div id="end-reasons" class="end-reasons hidden"></div>
             <dl id="end-stats" class="end-stats"></dl>
             <div id="end-week" class="end-week hidden"></div>
