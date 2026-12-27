@@ -18,15 +18,34 @@
     <meta name="twitter:card" content="summary_large_image" />
     <title>An’doSim</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='4' y='1' width='8' height='1' fill='%232a2231'/%3E%3Crect x='3' y='2' width='10' height='7' fill='%23e6ad85'/%3E%3Crect x='3' y='8' width='10' height='3' fill='%23a59d93'/%3E%3Crect x='5' y='5' width='1' height='2' fill='%232a2231'/%3E%3Crect x='10' y='5' width='1' height='2' fill='%232a2231'/%3E%3Crect x='2' y='11' width='12' height='5' fill='%234f87c9'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-Bu2G9pal.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/textes-Cf0Sxzbq.js">
-    <link rel="modulepreload" crossorigin href="./assets/monde-BS6gMy7T.js">
-    <link rel="modulepreload" crossorigin href="./assets/automation-Cx52g9d1.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendredi-CGUs71BW.js">
-    <link rel="modulepreload" crossorigin href="./assets/portrait-sxQZbPed.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-6eOufecq.css">
+    <script type="module" crossorigin src="./assets/index-1r2Unhwl.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/textes-b23TQ5Xh.js">
+    <link rel="modulepreload" crossorigin href="./assets/monde-C4Czzg6j.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendredi-C-Fq7TYs.js">
+    <link rel="modulepreload" crossorigin href="./assets/coupure-Vw5AU7X0.js">
+    <link rel="modulepreload" crossorigin href="./assets/automation-BkYUJc72.js">
+    <link rel="modulepreload" crossorigin href="./assets/dom-DaPE-VGy.js">
+    <link rel="modulepreload" crossorigin href="./assets/portrait-DmoCDeTS.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BBdb3rA2.css">
   </head>
   <body>
+    <!-- Secours : si le jeu n'a pas démarré au bout de dix secondes, jamais un écran noir muet (src/main.ts pose data-pret).
+         Écrit ici, hors de src/content : quand ce message sert, les textes du jeu ne sont justement pas arrivés. -->
+    <script>
+      setTimeout(function () {
+        if (document.documentElement.dataset.pret) return;
+        var p = document.createElement('p');
+        p.id = 'amorce';
+        p.style.cssText = 'position:fixed;inset:auto 1rem 20%;z-index:99;margin:0;padding:1rem;text-align:center;font:1rem/1.5 sans-serif;color:#f4ead6;background:#17141f';
+        p.textContent = 'Le jeu met du temps à démarrer. Votre partie est gardée. ';
+        var a = document.createElement('a');
+        a.href = './';
+        a.textContent = 'Recharger le jeu';
+        a.style.cssText = 'display:block;padding:.8rem;color:#f7cf6b';
+        p.appendChild(a);
+        document.body.appendChild(p);
+      }, 10000);
+    </script>
     <div id="app">
       <header id="hud" class="hud" data-t-label="hud.label">
         <div class="hud-block hud-clock">
@@ -345,8 +364,9 @@
           <span id="st-title" class="kit-title" data-t="studio.title"></span>
           <span id="st-points" class="st-points" data-t-title="studio.points"></span>
           <button id="st-close" class="kit-close" type="button" data-t-label="studio.close">✕</button>
+          <!-- La sonnerie couvre le titre, entre « retour » et « fermer » : aucun bouton de l'atelier ne bouge. -->
+          <div id="st-ring" class="kit-ring hidden"><button id="st-ring-text" class="kit-ring-answer" type="button"></button></div>
         </div>
-        <div id="st-ring" class="kit-ring hidden"><button id="st-ring-text" class="kit-ring-answer" type="button"></button></div>
         <div id="st-tabs" class="st-tabs" role="tablist" data-t-label="studio.title">
           <button class="st-tab" type="button" role="tab" data-tab="home" data-t="studio.tab.home"></button>
           <button class="st-tab" type="button" role="tab" data-tab="jobs"><span data-t="studio.tab.jobs"></span><span class="st-tab-n"></span></button>

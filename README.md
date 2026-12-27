@@ -14,6 +14,14 @@ Ce dépôt ne contient que la version compilée du jeu, publiée avec GitHub Pag
 
 ## Notes de mise à jour
 
+### 5.4 « Dans le noir » (27/12/2026)
+- Coupure de courant : certaines semaines, une heure sans appel, sans mail et sans atelier, de 14 h à 15 h. C'est annoncé le matin. Les fichiers bien faits tiennent seuls ; les autres se recopient à la main, à la lampe. À partir de deux fichiers perdus, c'est un carton.
+- Le bilan du soir explique chaque carton : ce qui a pesé, et le plus petit geste qui l'aurait évité.
+- « Répondre à tous », une fois par jour, quand les mails s'empilent. Une seule phrase pour tout le monde ; quelques-uns répondront.
+- Cafés : « Comme la dernière fois » repose la même répartition d'un seul geste.
+- Écran noir au retour sur le jeu : la partie est gardée, et le jeu essaie de se relancer tout seul à la même heure.
+- La sonnerie ne déplace plus les boutons et n'en cache plus aucun ; l'affichage est plus lisible en paysage et sur petit téléphone.
+
 ### 5.3 « Les cartons » (27/12/2026)
 - On peut enfin perdre. Une journée ratée pose un carton près de la chaise d'Ando, une belle journée en retire un. À trois dans la même semaine, il est remercié à 17 h 31, repris à 17 h 36 (seul candidat), et la partie revient au lundi matin. On perd la semaine, jamais la partie, et le carnet d'Ando reste. De petits cartons à côté du jour rappellent où l'on en est.
 - La faillite du service n'est plus un cul-de-sac : la direction étudie le dossier « cinq minutes », puis accorde un nouveau budget. La deuxième fois, elle ajoute une promotion.
