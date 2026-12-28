@@ -14,6 +14,14 @@ Ce dépôt ne contient que la version compilée du jeu, publiée avec GitHub Pag
 
 ## Notes de mise à jour
 
+### 5.5 « Toujours plus grand » (27/12/2026)
+- Un lundi sur deux, la direction confie un lieu de plus à Ando : la cave, le parking, l'ascenseur… Le jeudi soir, le lieu est à lui, fini ou non. Douze lieux, de plus en plus grands.
+- Le lundi, on peut promettre ce dossier « en cinq minutes ». Un carton est posé tout de suite. Tenu : il est rendu, avec de la réputation et des points de recherche. Raté : il reste jusqu'au vendredi. C'est facultatif.
+- Le bilan du vendredi dit ce qui bloque la suite de la carrière, avec le compte exact. Renvoyé deux fois sur le même lundi : le bilan nomme le motif.
+- Le panneau « Mon service » affiche ce qu'il manque pour le grade suivant.
+- Corrigé : un service resté longtemps dans le rouge ne pouvait plus embaucher. La direction éponge au bout de dix jours.
+- Chiffres plus lisibles (5, 8 et S ne se confondent plus), et humeur d'Ando mieux placée sur les petits téléphones.
+
 ### 5.4 « Dans le noir » (27/12/2026)
 - Coupure de courant : certaines semaines, une heure sans appel, sans mail et sans atelier, de 14 h à 15 h. C'est annoncé le matin. Les fichiers bien faits tiennent seuls ; les autres se recopient à la main, à la lampe. À partir de deux fichiers perdus, c'est un carton.
 - Le bilan du soir explique chaque carton : ce qui a pesé, et le plus petit geste qui l'aurait évité.
