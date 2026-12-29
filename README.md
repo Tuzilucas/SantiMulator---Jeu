@@ -14,6 +14,16 @@ Ce dépôt ne contient que la version compilée du jeu, publiée avec GitHub Pag
 
 ## Notes de mise à jour
 
+### 5.6 « La goutte de café de trop » (29/12/2026)
+- Ando peut craquer. Quand son humeur tombe trop bas, il sort le pistolet à fléchettes en mousse et le personnel court partout. Assez de fléchettes au but en moins d'une minute : il est calmé, pas de carton, la journée continue. Sinon, un carton le soir.
+- Le doigt sur l'écran déplace Ando et le fait tirer ; au clavier, flèches et Espace. Une visée automatique est proposée. Le lanceur grossit avec la carrière, jusqu'à la tourelle de direction.
+- Menu pause : un stand de tir, sans effet sur la partie, avec votre record.
+- Le carnet ouvert depuis la pause ne fait plus passer le temps : refermé, on revient à la pause.
+- Ando ne décroche plus un autre appel que celui annoncé, si l'appelant raccroche pendant qu'il marche.
+- L'objectif du jour reste écrit quand un message ou un mail attend ; l'astuce du téléphone dit quoi faire d'une formule « déjà dite » ; ✓ et ✦ sont repris à côté de leur explication dans l'atelier.
+- La barre du bas ne dépasse plus de l'écran quand tous ses boutons sont là.
+- Corrigé : une nouvelle version pouvait s'installer en gardant l'ancienne page à l'écran.
+
 ### 5.5 « Toujours plus grand » (27/12/2026)
 - Un lundi sur deux, la direction confie un lieu de plus à Ando : la cave, le parking, l'ascenseur… Le jeudi soir, le lieu est à lui, fini ou non. Douze lieux, de plus en plus grands.
 - Le lundi, on peut promettre ce dossier « en cinq minutes ». Un carton est posé tout de suite. Tenu : il est rendu, avec de la réputation et des points de recherche. Raté : il reste jusqu'au vendredi. C'est facultatif.
