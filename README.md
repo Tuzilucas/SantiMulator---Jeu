@@ -10,7 +10,23 @@ Antonio, dit Ando, a quitté l’Italie et la mine pour devenir l’informaticie
 
 Sur Android, ouvrez le lien dans Chrome, puis Menu ⋮ → « Installer l’application » pour l’avoir sur l’écran d’accueil, en plein écran et hors ligne.
 
-Ce dépôt ne contient que la version compilée du jeu, publiée avec GitHub Pages.
+## Pour qui
+
+Pour tout le monde : gratuit, sur téléphone, tablette ou ordinateur, sans compte. Votre partie est gardée sur votre appareil.
+
+## Où en est le jeu
+
+Vérifié le 30/12/2026 : la version en ligne est la **5.6 « La goutte de café de trop »** (29/12/2026). Aucune date annoncée
+pour la suite.
+
+## Ce dépôt
+
+Il ne contient que la **version compilée** du jeu, servie par GitHub Pages. Le code source n'est pas ici.
+
+| Élément | Rôle |
+|---|---|
+| `index.html`, `assets/`, `polices/`, `sw.js`, `manifest.webmanifest` | Le jeu. **Ne pas modifier à la main** : chaque publication remplace tout |
+| `README.md`, `LICENSE`, `POCKY.md` | Les seuls fichiers gardés d'une publication à l'autre |
 
 ## Notes de mise à jour
 
